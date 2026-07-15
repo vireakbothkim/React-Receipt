@@ -1,0 +1,136 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap");
+
+.receipt-wrap {
+  display: flex;
+  justify-content: center;
+  padding: 3rem 1rem;
+  background: #e8e2d3;
+  min-height: 100vh;
+  font-family: "IBM Plex Mono", monospace;
+}
+
+.receipt {
+  position: relative;
+  width: 340px;
+  background: #fbf7ee;
+  color: #2b2b2b;
+  padding: 28px 22px 20px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+.receipt-edge {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 10px;
+  background: linear-gradient(135deg, #e8e2d3 8px, transparent 0) 0 0 / 16px 16px repeat-x,
+    linear-gradient(-135deg, #e8e2d3 8px, transparent 0) 0 0 / 16px 16px repeat-x;
+}
+.receipt-edge-top {
+  top: -10px;
+}
+.receipt-edge-bottom {
+  bottom: -10px;
+  transform: rotate(180deg);
+}
+
+.receipt-header {
+  text-align: center;
+  margin-bottom: 12px;
+}
+.receipt-header h1 {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin: 0 0 6px;
+}
+.receipt-header p {
+  font-size: 11px;
+  color: #8b8579;
+  margin: 2px 0;
+  letter-spacing: 0.5px;
+}
+
+.receipt-dashed {
+  border-top: 1.5px dashed #c9c2b2;
+  margin: 14px 0;
+}
+
+.receipt-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.receipt-line {
+  display: flex;
+  align-items: baseline;
+  font-size: 13px;
+  padding: 6px 0;
+  gap: 6px;
+}
+
+.receipt-line-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.receipt-leader {
+  flex: 1;
+  border-bottom: 1px dotted #b8b1a0;
+  transform: translateY(-3px);
+}
+
+.receipt-line-price {
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.qty-control {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: #efe9db;
+  border-radius: 3px;
+  padding: 1px 4px;
+}
+.qty-control button {
+  border: none;
+  background: transparent;
+  color: #2b2b2b;
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  width: 16px;
+  line-height: 1;
+}
+.qty-control button:hover {
+  color: #c0392b;
+}
+.qty-value {
+  font-size: 11px;
+  color: #8b8579;
+  min-width: 18px;
+  text-align: center;
+}
+
+.receipt-totals .receipt-line {
+  font-size: 13px;
+}
+.receipt-total {
+  font-weight: 600;
+  font-size: 15px;
+  border-top: 1.5px solid #2b2b2b;
+  margin-top: 4px;
+  padding-top: 10px;
+}
+
+.receipt-thanks {
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #8b8579;
+  margin: 18px 0 14px;
+}
